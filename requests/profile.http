@@ -1,0 +1,4 @@
+### Get user profile
+GET {{baseUrl}}/api/v1/users/me/profiles
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}

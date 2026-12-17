@@ -1,0 +1,20 @@
+### get all categories of user
+GET {{baseUrl}}/api/v1/users/me/categories
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+### get categories of user based on typeId
+GET {{baseUrl}}/api/v1/users/me/categories?typeId=8dcdd494-c462-4323-8227-0270e85a6c63
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+
+### create new category for user
+POST {{baseUrl}}/api/v1/users/me/categories
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+{
+  "transactionTypeId": "8dcdd494-c462-4323-8227-0270e85a6c63",
+  "categoryName": "Medical"
+}

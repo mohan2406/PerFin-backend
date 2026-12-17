@@ -1,0 +1,23 @@
+### Register a user
+
+POST http://localhost:8080/api/v1/auth/register
+Content-Type: application/json
+
+{
+  "name": "mohan",
+  "email": "mohan1@email.com",
+  "password": "password@123"
+}
+
+### Login a user
+POST http://localhost:8080/api/v1/auth/login
+Content-Type: application/json
+
+{
+  "email": "mohan1@email.com",
+  "password": "password@123"
+}
+
+### refresh token
+POST http://localhost:8080/api/v1/auth/refresh
+Content-Type: application/json

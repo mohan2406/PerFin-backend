@@ -1,0 +1,41 @@
+### Get all transactions
+GET {{baseUrl}}/api/v1/users/me/transactions?page=1&size=5
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+
+### create new transaction
+POST {{baseUrl}}/api/v1/users/me/transactions
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+{
+  "typeId": "8dcdd494-c462-4323-8227-0270e85a6c63",
+  "categoryId": "15b7d76e-284f-4fa8-94e8-82bb7f8efac9",
+  "amount": 1500,
+  "transactionDate": "2026-12-10"
+}
+
+### update transaction
+PUT {{baseUrl}}/api/v1/users/me/transactions/5f66c305-f333-4f3c-81c6-1a5402178e3c
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+{
+  "typeId": "8dcdd494-c462-4323-8227-0270e85a6c63",
+  "categoryId": "15b7d76e-284f-4fa8-94e8-82bb7f8efac9",
+  "amount": 1500,
+  "description": "",
+  "transactionDate": "2026-12-10"
+}
+
+### get a transaction with transaction-id
+GET {{baseUrl}}/api/v1/users/me/transactions/5f66c305-f333-4f3c-81c6-1a5402178e3c
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+
+### get transaction summnary
+GET {{baseUrl}}/api/v1/users/me/transactions/summary
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
